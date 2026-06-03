@@ -1,6 +1,6 @@
 .PHONY: build run clean test fmt vet
 
-# Build the application
+# Build the application22
 build:
 	go build -o server cmd/server/main.go
 
